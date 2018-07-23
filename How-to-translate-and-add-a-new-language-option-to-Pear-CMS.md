@@ -1,4 +1,4 @@
-# How to translate and add a new language option to Pear CMS
+# Adding a language and translating it
 Language barriers can be a major issue to many and Pear CMS would like to allow you to engage your players in every possible way and in order to do that we also need to get rid of the language barriers and in order to do that we have added localization support for Pear CMS - and getting it translated into your language is very easy!
 
 ### Using French (FR) as an example below.
