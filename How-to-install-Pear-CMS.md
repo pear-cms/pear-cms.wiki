@@ -11,5 +11,6 @@ There are a few requirements that must be met by Pear CMS in order to function p
 2. Navigate into `pear-cms`.
 3. Rename `.env.example` to `.env` and adjust it with the appropriate information that you use.
 4. Execute the SQL queries located in the `sql` folder in your MySQL database.
-5. Navigate to `http://your-domain.com` and explore the wonders of **Pear CMS**.
-6. If you encounter file permissions issues you may refer to the following [link](https://laracasts.com/discuss/channels/general-discussion/laravel-framework-file-permission-security).
+5. Run `**php artisan key:generate**` in the main **Pear CMS** directory.
+6. Navigate to `http://your-domain.com` and explore the wonders of **Pear CMS**.
+7. If you encounter file permissions issues you may refer to the following [link](https://laracasts.com/discuss/channels/general-discussion/laravel-framework-file-permission-security).
